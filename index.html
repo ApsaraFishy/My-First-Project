@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile Template</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Playwrite+NO:wght@100..400&family=Roboto:ital,wght@0,100..900;1,100..900&family=Roboto+Slab:wght@100..900&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+    <main>
+        <section id="nav">
+            <nav class="nav_inner">
+                <div class="col_box logo_box">
+                    <span class="name_style">Meenakshi S</span>
+                </div>
+                <div class="col_box menu_box">
+                    <!-- Hamburger button — visible only on mobile -->
+                    <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+                    <div class="navbar_align_right" id="nav_menu">
+                        <ul>
+                            <li><a href="#home">Home</a></li>
+                            <li><a href="#aboutme">About Me</a></li>
+                            <li><a href="#contact">Contact</a></li>
+                            <li class="dropdown">
+                                <a href="#work">Work</a>
+                                <ul>
+                                    <li><a href="#work">Item 1</a></li>
+                                    <li><a href="#work">Item 2</a></li>
+                                </ul>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </nav>
+        </section>
+
+        <section id="home" class="hero_section">
+            <div class="common_padding hero_container">
+                <div class="col_2_Grid">
+                    <div class="hero_text">
+                        <h2>Hi There</h2>
+                        <h3>I'm Meenakshi S</h3>
+                        <p class="role">Web developer</p><br>
+                        <small>Lorem Ipsum is simply dummy text of the <br>printing and typesetting industry.</small>
+                        <div class="align_cta">
+                            <a href="#contact" class="cta_button hire_me">Hire me</a>
+                            <a href="#work" class="cta_button view_work">View my work</a>
+                        </div>
+                    </div>
+                    <div class="hero_image_wrap">
+                        <div class="box">
+                            <img src="https://placehold.co/300x300?text=Profile+Pic" alt="Profile photo of Meenakshi S" loading="lazy" width="300" height="300">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="container" id="aboutme">
+            <div class="text_style">
+                <h1>What I Do</h1>
+            </div>
+            <div class="col_3_Grid">
+                <div class="card">
+                    <div class="image">
+                        <img src="https://placehold.co/320x180?text=Image+1" alt="Web development project" loading="lazy">
+                    </div>
+                    <h2>WEB DEVELOPMENT</h2>
+                    <p>
+                        Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type.
+                    </p>
+                </div>
+                <div class="card">
+                    <div class="image">
+                        <img src="https://placehold.co/320x180?text=Image+2" alt="Hybrid app development project" loading="lazy">
+                    </div>
+                    <h2>Hybrid app developer</h2>
+                    <p>
+                        It is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout.
+                    </p>
+                </div>
+                <div class="card">
+                    <div class="image">
+                        <img src="https://placehold.co/320x180?text=Image+3" alt="Marketo tool project" loading="lazy">
+                    </div>
+                    <h2>Marketo tool specialist</h2>
+                    <p>
+                        There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section class="container" id="work">
+            <div class="col_2_Grid common_padding">
+                <div class="profile_box" style="margin: 0 auto;"></div>
+                <div>
+                    <div class="about">
+                        <div class="text_style">
+                            <h1 class="no_margin">Works</h1>
+                        </div>
+                        <p class="desc">
+                            I'm a web developer and graphic designer with 4+ years of experience.
+                            I specialize in building responsive websites and creating clean,
+                            professional designs that help businesses grow online.
+                        </p>
+                        <div class="item">
+                            <span class="icon"><i class="fa-solid fa-check"></i></span>
+                            <p>4+ years experience in web development</p>
+                        </div>
+                        <div class="item">
+                            <span class="icon"><i class="fa-solid fa-check"></i></span>
+                            <p>HTML, CSS, WORDPRESS, ELEMENTOR</p>
+                        </div>
+                        <div class="item">
+                            <span class="icon"><i class="fa-solid fa-check"></i></span>
+                            <p>Design to code & website setup expert</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="container common_padding">
+            <div class="centered">
+                <h2>
+                    HAVE A PROJECT IN MIND? LET'S BUILD <br>
+                    SOMETHING GREAT TOGETHER.
+                </h2>
+            </div>
+            <div class="footer_buttons">
+                <a href="#contact" class="cta_button hire_me">Hire me</a>
+                <a href="#work" class="cta_button view_work">View my work</a>
+            </div>
+        </section>
+
+        <section class="footer_section" id="contact">
+            <div class="container common_padding">
+                <div class="footer">
+                    <div class="left">
+                        <h2>Meenakshi S</h2>
+                        <span class="role">Web Developer</span>
+                        <p class="copy">© 2026 Meenakshi S all rights reserved</p>
+                    </div>
+                    <div class="right">
+                        <div class="item">
+                            <i class="fa-solid fa-envelope"></i>
+                            <p><a href="mailto:meena0808@gmail.com">meena0808@gmail.com</a></p>
+                        </div>
+                        <div class="item">
+                            <i class="fa-brands fa-linkedin"></i>
+                            <p><a href="https://www.linkedin.com/in/meenakshi-s-6308b416a/" target="_blank" rel="noopener noreferrer">linkedin.com/in/meenakshi-s</a></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script>
+        // Sticky nav
+        const nav = document.querySelector('#nav');
+        const heroSection = document.querySelector('#home');
+
+        window.addEventListener('scroll', () => {
+            const heroBottom = heroSection.getBoundingClientRect().bottom;
+            if (heroBottom <= 0) {
+                nav.classList.add('nav_sticky');
+            } else {
+                nav.classList.remove('nav_sticky');
+            }
+        });
+
+      
+
+        // Hamburger toggle
+        const hamburger = document.getElementById('hamburger');
+        const navMenu = document.getElementById('nav_menu');
+
+        hamburger.addEventListener('click', () => {
+            navMenu.classList.toggle('open');
+            hamburger.classList.toggle('active');
+        });
+
+        // Close menu on link click
+        navMenu.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                navMenu.classList.remove('open');
+                hamburger.classList.remove('active');
+            });
+        });
+    </script>
+</body>
+</html>

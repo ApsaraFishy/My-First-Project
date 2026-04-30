@@ -1,0 +1,599 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Roboto Slab", serif;
+} 
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.common_padding {
+    padding: 50px 0px;
+}
+
+.name_style {
+    text-transform: uppercase;
+    font-family: "Roboto", sans-serif;
+    font-size: 29px;
+    letter-spacing: 1px;
+}
+
+.container {
+    margin: 10px 70px;
+}
+
+
+#nav {
+    top: 0;
+    z-index: 1000;
+    transition: box-shadow 0.3s ease;
+}
+
+#nav.nav_sticky {
+    position: fixed;
+    width: 100%;
+    box-shadow: 0 2px 16px rgba(0, 0, 0, 0.08);
+}
+
+#nav.nav_sticky + section {
+    margin-top: 80px;
+}
+
+.nav_inner {
+    display: flex;
+    align-items: stretch;
+}
+
+.logo_box {
+    flex: 1;
+}
+
+.menu_box {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    position: relative;
+}
+
+.col_2_Grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+
+.col_3_Grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+}
+
+.col_box {
+    background-color: bisque;
+    padding: 20px;
+}
+
+.navbar_align_right {
+    padding: 0px 10px;
+}
+
+.navbar_align_right ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    text-transform: uppercase;
+    display: flex;
+    align-items: center;
+}
+
+.navbar_align_right ul li {
+    display: inline;
+    padding: 0 10px;
+}
+
+.navbar_align_right ul li a:hover {
+    border-bottom: 2px solid #333;
+    padding-bottom: 2px;
+}
+
+
+.hero_section {
+    background-color: #fdf8f4;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.hero_container {
+    margin: 0 70px;
+}
+
+.hero_text {
+    margin-left: 90px;
+}
+
+.hero_image_wrap {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+.dropdown {
+    position: relative;
+    display: inline-block;
+    cursor: pointer;
+}
+
+.dropdown::after {
+    content: " ▾";
+    font-size: 11px;
+}
+
+.navbar_align_right ul li.dropdown ul {
+    display: block;
+    position: absolute;
+    background-color: bisque;
+    min-width: 160px;
+    right: 0;
+    top: calc(100% + 10px);
+    border-top: 2px solid #c9a87a;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+    list-style: none;
+    padding: 6px 0;
+    margin: 0;
+    opacity: 0;
+    transform: translateY(-6px);
+    pointer-events: none;
+    transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+.navbar_align_right ul li.dropdown ul li {
+    display: list-item;
+    padding: 0;
+}
+
+.navbar_align_right ul li.dropdown ul li a,
+.navbar_align_right ul li.dropdown ul li {
+    display: block;
+    padding: 10px 18px;
+    font-size: 13px;
+    font-family: "Roboto", sans-serif;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    color: #333;
+    cursor: pointer;
+    transition: background-color 0.15s ease;
+}
+
+.navbar_align_right ul li.dropdown ul li:hover {
+    background-color: #f2d9b8;
+}
+
+.navbar_align_right ul li.dropdown:hover ul {
+    opacity: 1;
+    transform: translateY(0);
+    pointer-events: auto;
+}
+
+.dropdown_align {
+    float: right;
+}
+
+.hamburger {
+    display: none;
+    flex-direction: column;
+    gap: 5px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 6px;
+}
+
+.hamburger span {
+    display: block;
+    width: 24px;
+    height: 2px;
+    background-color: #333;
+    transition: all 0.3s ease;
+    transform-origin: center;
+}
+
+.hamburger.active span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+.hamburger.active span:nth-child(2) { opacity: 0; }
+.hamburger.active span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+
+/******/
+.main_content {
+    padding: 10px 10px;
+    text-transform: capitalize;
+    color: tomato;
+    font-size: 17px;
+    text-align: center;
+    font-family: "Playwrite NO", cursive;
+}
+
+.no_margin { margin: 0; }
+.centered  { text-align: center; }
+
+.footer_section {
+    background-color: bisque;
+    border-top: 1px solid #ddd;
+}
+
+
+.card {
+    width: 320px;
+    background: #fff;
+    padding: 20px;
+    text-align: center;
+    margin: 50px auto;
+    border-radius: 6px;
+    transition: all 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+}
+
+.image {
+    width: 100%;
+    height: 180px;
+    background: #ccc;
+    margin-bottom: 20px;
+    overflow: hidden;
+}
+
+.image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.card h2 {
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.card p {
+    font-size: 13px;
+    color: #666;
+    line-height: 1.5;
+}
+
+
+.text_style {
+    text-align: center;
+    text-decoration: underline;
+    font-family: "Ubuntu", sans-serif;
+    font-weight: 500;
+    font-style: normal;
+    letter-spacing: 0.5px;
+}
+
+
+.align_cta {
+    display: flex;
+    gap: 10px;
+}
+
+.cta_button {
+    display: inline-block;
+    margin: 20px 0px;
+    text-align: center;
+    border: 1px solid transparent;
+    padding: 14px;
+    width: 40%;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.cta_button.hire_me {
+    background: #222;
+    color: #fff;
+}
+
+.cta_button.view_work {
+    background: transparent;
+    border: 1px solid #222;
+    color: #222;
+}
+
+.cta_button.hire_me:hover  { background-color: #444; }
+.cta_button.view_work:hover { background-color: #f0f0f0; }
+
+
+.box {
+    position: relative;
+    width: 300px;
+    height: 300px;
+    overflow: hidden;
+}
+
+.box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.profile_box {
+    position: relative;
+    width: 300px;
+    height: 300px;
+    background-image: url('https://placehold.co/300x300?text=Profile+Pic');
+}
+
+.profile_box::after {
+    content: "";
+    position: absolute;
+    bottom: 20px;
+    right: 20px;
+    width: 100%;
+    height: 100%;
+    border: 2px solid gray;
+    z-index: -1;
+}
+
+
+.about {
+    width: 400px;
+}
+
+.desc {
+    font-size: 14px;
+    color: #555;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.item {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.icon {
+    display: inline-block;
+    width: 28px;
+    height: 28px;
+    border: 2px solid #e07b54;
+    text-align: center;
+    line-height: 26px;
+    font-weight: bold;
+    margin-right: 15px;
+    flex-shrink: 0;
+}
+
+.item p {
+    font-size: 14px;
+    color: #444;
+    margin: 0;
+}
+
+
+.footer_buttons {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+
+.footer {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.left h2 {
+    margin: 0;
+    font-size: 22px;
+}
+
+.role {
+    display: inline-block;
+    background: #333;
+    color: #fff;
+    padding: 5px 10px;
+    margin: 10px 0;
+    font-size: 13px;
+}
+
+.copy {
+    font-size: 12px;
+    color: #555;
+}
+
+.right .item {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.right i {
+    font-size: 20px;
+    margin-right: 15px;
+}
+
+.right p {
+    font-size: 14px;
+    margin: 0;
+}
+
+.right a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.right a:hover {
+    text-decoration: underline;
+}
+
+/* =====================================================
+   RESPONSIVE — TABLET  (max 768px)
+   ===================================================== */
+@media (max-width: 768px) {
+
+    .container,
+    .hero_container {
+        margin: 10px 24px;
+    }
+
+    .hamburger {
+        display: flex;
+    }
+
+    .navbar_align_right {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background-color: bisque;
+        z-index: 999;
+        padding: 0;
+    }
+
+    .navbar_align_right.open {
+        display: block;
+    }
+
+    .navbar_align_right ul {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 8px 0;
+    }
+
+    .navbar_align_right ul li {
+        display: block;
+        width: 100%;
+        padding: 12px 20px;
+        border-bottom: 1px solid #e8cda8;
+        box-sizing: border-box;
+    }
+
+    
+    .navbar_align_right ul li.dropdown ul {
+        position: static;
+        opacity: 1;
+        transform: none;
+        pointer-events: auto;
+        box-shadow: none;
+        border-top: none;
+        background-color: #f2d9b8;
+        display: none;
+        padding: 0;
+        min-width: unset;
+    }
+
+    .navbar_align_right ul li.dropdown:hover ul,
+    .navbar_align_right ul li.dropdown.open ul {
+        display: block;
+    }
+
+    .navbar_align_right ul li.dropdown ul li {
+        padding: 10px 30px;
+    }
+
+   
+    .col_2_Grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero_text {
+        margin-left: 0;
+        text-align: center;
+        padding: 0 20px;
+    }
+
+    .align_cta {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .cta_button {
+        width: auto;
+        padding: 12px 28px;
+    }
+
+    .hero_image_wrap {
+        padding: 10px 0 30px;
+    }
+
+    .box {
+        width: 220px;
+        height: 220px;
+        margin: 0 auto;
+    }
+
+    .col_3_Grid {
+        grid-template-columns: 1fr;
+    }
+
+    .card {
+        width: 100%;
+        box-sizing: border-box;
+        margin: 20px 0;
+    }
+
+   
+    .profile_box {
+        width: 220px;
+        height: 220px;
+        margin: 0 auto 30px !important;
+    }
+
+    .about {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .footer_buttons {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .footer {
+        flex-direction: column;
+        gap: 30px;
+    }
+}
+
+/* =====================================================
+   RESPONSIVE — MOBILE  (max 480px)
+   ===================================================== */
+@media (max-width: 480px) {
+
+    .container,
+    .hero_container {
+        margin: 10px 16px;
+    }
+
+    .name_style {
+        font-size: 18px;
+    }
+
+    .hero_text h2 { font-size: 20px; }
+    .hero_text h3 { font-size: 17px; }
+
+    .box {
+        width: 180px;
+        height: 180px;
+    }
+
+    .profile_box {
+        width: 180px;
+        height: 180px;
+    }
+
+    .centered h2 {
+        font-size: 15px;
+    }
+
+    .cta_button {
+        width: 100%;
+        box-sizing: border-box;
+    }
+}
